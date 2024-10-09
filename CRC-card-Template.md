@@ -1,6 +1,4 @@
-|Class|
-| --- |
-| Responsibilities | Collaborators |
-| --- | --- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+### Class Name
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Content  | Content  |
