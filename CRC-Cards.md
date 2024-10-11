@@ -1,23 +1,17 @@
 ### Event
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Store information about an event. <br/> - Keep track of entrants who are waiting for the draw of an event. <br/> - Keep track of entrants chosen as attendees of an event. <br/> - Randomly select entrants from waiting list. <br/> - Send notifications for event updates. <br/> - Generate QR code for event registration | Facility <br/> User <br/> QRCode |
+| - Store information about an event. <br/> - Keep track of entrants who are waiting for the draw of an event. <br/> - Keep track of entrants chosen as attendees of an event. <br/> - Randomly select entrants from waiting list. <br/> - Send notifications to users for event updates. <br/> - Generate QR code for event registration | Facility <br/> User <br/> QRCode <br/> EventFragment <br/> EventController  |
 
 ### Facility
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Store information about a facility. <br/> - Link facilities to events and organizers. | Event <br/> User <br/> |
+| - Store information about a facility. <br/> - Link facilities to events and organizers. | Event <br/> User <br/> FacilityFragment <br/> FacilityController|
 
 ### User
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Store information about a user.<br/> - Keeps track of user's status as an entrant, organizer and admin.<br/> - For entrants: Keep list of entered events, and events being waited for. <br/> - For organizers: Keep list of owned events and owned facilities. <br/> - Handle profile pictures (upload, removal, deterministic generation) <br/> - User settings (opt out of notifications) | Event<br/> Facility<br/> Media <br/> QRCode <br/>|
-
-
-### Media
-| Responsibilities  | Collaborators |
-| ------------- | ------------- |
-| - Handle event posters and profile images. <br/> - Manage uploading, editing, and deleting images. <br/> - Automatically generate profile picture if not uploaded. | Event<br/> User<br/> |
+| - Store information about a user.<br/> - Keep list of entered events, and events being waited for. <br/> - Keep list of owned facility and owned events. <br/> - Store profile picture of a user. <br/> Store images uploaded by a user. <br/> - Allows/denies user permissions depending on status as entrant, organizer or admin. <br/> - Store user settings (ex: opt out of notifications) | Event<br/> Facility<br/> Media <br/> QRCode <br/> ProfileFragment <br/> ManageProfileFragment <br/> UserController <br/>|
 
 ### QRCode
 | Responsibilities  | Collaborators |
@@ -27,7 +21,7 @@
 ### UserController
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Handle user profile changes (email, name, pfp). <br/> - Handle user settings (opt in/out of notifications). <br/> - Handle deterministic profile image generation. | Media<br/> User<br/> |
+| - Handle user profile changes (email, name, pfp). <br/> - Handle user settings changes (opt in/out of notifications). <br/> - Handle deterministic profile image generation. | User<br/> ProfileFragment<br/> ManageProfileFragment<br/> |
 
 ### EventController
 | Responsibilities  | Collaborators |
@@ -37,12 +31,7 @@
 ### FacilityController
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Handle facility changes. <br/> - Link facilities to events. | Facility<br/> Event<br/> |
-
-### ImageController
-| Responsibilities  | Collaborators |
-| ------------- | ------------- |
-| - Handle image changes (uploads, edits, deletions). | Media<br/> User<br/> |
+| - Handle user's changes to a facility. <br/> - Link facilities to events. | Facility<br/> Event<br/> |
 
 ### QRCodeController
 | Responsibilities  | Collaborators |
@@ -54,20 +43,15 @@
 | ------------- | ------------- |
 | - Display user profile information. | User<br/> |
 
-### CreateProfileFragment
+### ManageProfileFragment
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Allow user to input information and create a profile. <br/> - Handle deterministic profile image generation <br/> | User<br/> UserController<br/> |
-
-### EditProfileFragment
-| Responsibilities  | Collaborators |
-| ------------- | ------------- |
-| - Allow user to edit their profile and settings. | User<br/> UserController<br/> |
+| - Allow user to input, edit, and remove information.  <br/> - Allow user to input, edit, and remove profile picture.  <br/> - Allow user to input and edit settings.  <br/>| User<br/> UserController<br/> ||
 
 ### DeleteProfileFragment
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Allow user or admin to delete a profile. | User<br/> Admin<br/> |
+| - Allow admin to delete a profile. | User<br/> UserController<br/> Admin<br/> |
 
 ### EventFragment
 | Responsibilities  | Collaborators |
