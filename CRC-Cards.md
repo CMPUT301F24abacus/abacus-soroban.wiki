@@ -1,17 +1,17 @@
 ### Event
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Store information about an event. <br/> - Keep track of entrants who are waiting for the draw of an event. <br/> - Keep track of entrants chosen as attendees of an event. <br/> - Randomly select entrants from waiting list. <br/> - Send notifications to users for event updates. <br/> - Generate QR code for event registration | Facility <br/> User <br/> QRCode <br/> EventFragment <br/> EventController  |
+| - Store information about an event. <br/> - Keep track of entrants who are waiting for the draw of an event. <br/> - Keep track of entrants chosen as attendees of an event. <br/> - Randomly select entrants from waiting list. <br/> - Send notifications to users for event updates. <br/> - Generate QR code for event registration | Facility <br/> User <br/> QRCode <br/> EventFragment <br/> DeleteEventFragment <br/> ManageEventFragment <br/> JoinEventFragment <br/> EventController  |
 
 ### Facility
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Store information about a facility. <br/> - Link facilities to events and organizers. | Event <br/> User <br/> FacilityFragment <br/> FacilityController|
+| - Store information about a facility. <br/> - Link facilities to events and organizers. | Event <br/> User <br/> FacilityFragment <br/> CreateEventFragment <br/> DeleteFacilityFragment <br/> FacilityController|
 
 ### User
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Store information about a user.<br/> - Keep list of entered events, and events being waited for. <br/> - Keep list of owned facility and owned events. <br/> - Store profile picture of a user. <br/> Store images uploaded by a user. <br/> - Allows/denies user permissions depending on status as entrant, organizer or admin. <br/> - Store user settings (ex: opt out of notifications) | Event<br/> Facility<br/> Media <br/> QRCode <br/> ProfileFragment <br/> ManageProfileFragment <br/> UserController <br/>|
+| - Store information about a user. <br/> - Keep list of entered events, and events being waited for. <br/> - Keep list of owned facility and owned events. <br/> - Store profile picture of a user. <br/> - Handle deterministic profile image generation (if no profile picture is provided). <br/> - Store images uploaded by a user. <br/> - Allows/denies user permissions depending on status as entrant, organizer or admin. <br/> - Store user settings (opt out of notifications) | Event<br/> Facility<br/> Media <br/> QRCode <br/> ProfileFragment <br/> ManageProfileFragment <br/> DeleteProfileFragment <br/> CreateFacilityFragment <br/>  UserController <br/>|
 
 ### QRCode
 | Responsibilities  | Collaborators |
@@ -21,17 +21,17 @@
 ### UserController
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Handle user profile changes (email, name, pfp). <br/> - Handle user settings changes (opt in/out of notifications). <br/> - Handle deterministic profile image generation. | User<br/> ProfileFragment<br/> ManageProfileFragment<br/> |
+| - Handle user profile changes (email, name, profile picture). <br/> - Handle user settings changes (opt in/out of notifications). | User<br/> ProfileFragment <br/> ManageProfileFragment <br/> DeleteProfileFragment <br/> CreateFacilityFragment <br/> |
 
 ### EventController
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Handle event creation, modification, and deletion. <br/> - Manage event participant selection and notifications? <br/> - Handle cancellation and replacement of entrants. | Event<br/> Facility<br/> User<br/> QRCode |
+| - Handle modifications to event information, requirements. <br/> - Handle event poster uploads and updates. <br/> - Handle cancellation and replacement of entrants. <br/> - Handle notifications sent to entrants. | Event<br/> EventFragment <br/> DeleteEventFragment <br/> ManageEventFragment <br/> JoinEventFragment <br/> |
 
 ### FacilityController
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Handle user's changes to a facility. <br/> - Link facilities to events. | Facility<br/> Event<br/> |
+| - Handle user's changes to a facility. <br/> - Link facilities to events. | Facility<br/> Event<br/> FacilityFragment <br/> CreateEventFragment <br/> DeleteFacilityFragment <br/> |
 
 ### QRCodeController
 | Responsibilities  | Collaborators |
@@ -51,59 +51,54 @@
 ### DeleteProfileFragment
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Allow admin to delete a profile. | User<br/> UserController<br/> Admin<br/> |
+| - Allow admin to delete a profile. | User<br/> UserController<br/> |
 
 ### EventFragment
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Display event details. | Event |
+| - Display event details. | Event<br/> |
 
 ### JoinEventFragment
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Allow users to join the event waiting list. | Event<br/> User|
+| - Allow users to join the event waiting list (i.e. register). | Event<br/> EventController <br/> User <br/>|
 
 ### CreateEventFragment
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Allows organizers to create events. <br/> - Generate QR codes. | Event<br/> QRCode |
+| - Allows users to create events (and become an organizer). <br/> | Facility <br/> FacilityController </br>  User <br/> |
 
-### EditEventFragment
+### ManageEventFragment
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Allow the event-organizer to edit event details. | Event |
+| - Allow the event-organizer to edit event details. | Event <br/> EventController <br/>  User <br/>|
 
 ### DeleteEventFragment
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Allow event organizer or admin to delete events. | Event |
+| - Allow an admin to delete events. | Event <br/> EventController <br/>|
 
-### PosterFragment
+### ManagePosterFragment
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Display event posters. | Media |
-
-### CreatePosterFragment
-| Responsibilities  | Collaborators |
-| ------------- | ------------- |
-| - Allow organizers to upload event posters. | Media<br/> |
-
-### DeletePosterFragment
-| Responsibilities  | Collaborators |
-| ------------- | ------------- |
-| - Allow admins or owners of the facility to delete event posters. | Media |
+| - Allow organizers to upload and update event posters. | Event <br/> EventController <br/> User <br/>|
 
 ### InvitationFragment
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Allow entrant to join/decline invitations to an event. | Event<br/> User |
+| - Allow entrant to join/decline invitations to an event. | Event<br/> EventController <br/> User <br/>|
 
 ### CancelEntrantFragment
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Allow event organizers to cancel an entrant's participation | Event |
+| - Allow event organizers to cancel an entrant's participation. | Event<br/> EventController <br/> User <br/>|
 
 ### ViewEntrantsFragment
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Allow event organizers to view all entrants and their status (waiting, chosen, canceled, enrolled) | Event |
+| - Allow event organizers to view all entrants and their status (waiting, chosen, canceled, enrolled) | Event <br/>|
+
+### DeleteImageFragment
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| - Allow admins delete event images (event posters, profile pictures, etc.). | User |
