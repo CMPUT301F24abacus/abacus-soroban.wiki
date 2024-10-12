@@ -16,12 +16,12 @@
 ### QRCode
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Generate QR code linked to event. <br/> - Store hash data of generated QR codes. <br/> - Allow QR code scanning functionality. | Event<br/> User<br/> DeleteQRDataFragment </br> QRCodeController </br>|
+| - Generate QR code linked to event. <br/> - Store hash data of generated QR codes. <br/> - Allow QR code scanning functionality. | Event<br/> User<br/> DeleteQRDataFragment <br/> QRCodeController </br>|
 
 ### Image
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Store information related to an image (user who uploaded it, image file). <br/> | Event<br/> Image<br/>  BrowseImageFragment </br> DeleteImageFragment </br> ImageController </br> |
+| - Store information related to an image (user who uploaded it, image file). <br/> | Event<br/> Image<br/>  BrowseImageFragment <br/> DeleteImageFragment <br/> ImageController <br/> |
 
 ### UserController
 | Responsibilities  | Collaborators |
@@ -46,7 +46,7 @@
 ### ImageController
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Handle user's changes to images. <br/> | Event<br/> User<br/> DeleteImageFragment</br> |
+| - Handle user's changes to images. <br/> | Event<br/> User<br/> DeleteImageFragment<br/> |
 
 ### ProfileFragment
 | Responsibilities  | Collaborators |
@@ -56,7 +56,7 @@
 ### BrowseProfileFragment
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Allow admins to browse profiles | User </br> |
+| - Allow admins to browse profiles | User <br/> |
 
 ### ManageProfileFragment
 | Responsibilities  | Collaborators |
@@ -81,7 +81,7 @@
 ### CreateEventFragment
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Allows users to create events (and become an organizer). <br/> | Facility <br/> FacilityController </br>  User <br/> |
+| - Allows users to create events (and become an organizer). <br/> | Facility <br/> FacilityController <br/>  User <br/> |
 
 ### ManageEventFragment
 | Responsibilities  | Collaborators |
@@ -116,14 +116,19 @@
 ### BrowseImageFragment
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Allow admins to browse images (event posters, profile pictures, etc.). | Image </br> User</br> Event</br>|
+| - Allow admins to browse images (event posters, profile pictures, etc.). | Image <br/> User<br/> Event</br>|
 
 ### DeleteImageFragment
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Allow admins to delete images (event posters, profile pictures, etc.). | Image </br> User</br> Event</br> ImageController </br>  |
+| - Allow admins to delete images (event posters, profile pictures, etc.). | Image <br/> User<br/> Event<br/> ImageController <br/>  |
 
 ### DeleteQRDataFragment
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Allow admins to delete images (event posters, profile pictures, etc.). | QRCode</br> QRCodeController</br> User</br>  |
+| - Allow admins to delete images (event posters, profile pictures, etc.). | QRCode<br/> QRCodeController<br/> User<br/>  |
+
+### MainActivity
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| - Creates new fragments to allow users to view their profile, events, and facility <br/> - Sets up listeners for various UI elements to allow fragments to be displayed when necessary | Event <br/> User<br/> Facility <br/> QRCode <br/> Image <br/> UserController <br/>EventController <br/> FacilityController <br/> QRCodeController <br/> ImageController <br/> ProfileFragment <br/> BrowseProfileFragment <br/> ManageProfileFragment <br/> DeleteProfileFragment <br/> EventFragment <br/> JoinEventFragment <br/> CreateEventFragment <br/> ManageEventFragment <br/> DeleteEventFragment <br/> ManagePosterFragment <br/> InvitationFragment <br/> CancelEntrantFragment <br/> ViewEntrantsFragment <br/>BrowseImageFragment <br/> DeleteImageFragment <br/> DeleteQRDataFragment   |
