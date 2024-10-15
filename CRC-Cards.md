@@ -53,6 +53,11 @@
 | ------------- | ------------- |
 | - Display user profile information. | User<br/> MainActivity |
 
+### UploadProfilePictureFragment
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| - Allow users to upload and update their profile picture | User <br/> UserController <br/> MainActivity|
+
 ### BrowseProfileFragment
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
@@ -61,7 +66,12 @@
 ### ManageProfileFragment
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Allow user to input, edit, and remove information.  <br/> - Allow user to input, edit, and remove profile picture.  <br/> - Allow user to input and edit settings.  <br/>| User<br/> UserController<br/> MainActivity |
+| - Allow user to input, edit, and remove information.  <br/> - Allow user to remove profile picture. <br/>| User<br/> UserController<br/> MainActivity |
+
+### ManageNotificationsFragment
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| - Allow user to manage notifications received from events, organizers and admins.  <br/>| User<br/> UserController<br/> MainActivity |
 
 ### DeleteProfileFragment
 | Responsibilities  | Collaborators |
@@ -73,6 +83,11 @@
 | ------------- | ------------- |
 | - Display event details. | Event<br/> MainActivity |
 
+### UploadPosterFragment
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| - Allow organizers to upload and update their event's poster. | User <br/> Event <br/> EventController <br/> MainActivity|
+
 ### BrowseEventsFragment
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
@@ -82,6 +97,11 @@
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | - Allow users to join an event waiting list (i.e. register). | Event<br/> EventController <br/> User <br/> MainActivity|
+
+### ConfirmationFragment
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| - Informs user that their place in an event's waiting list is confirmed. | Event<br/> MainActivity|
 
 ### LeaveEventFragment
 | Responsibilities  | Collaborators |
@@ -102,6 +122,22 @@
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | - Allow an admin to delete events. | Event <br/> EventController <br/> User <br/> MainActivity|
+
+###EventQRCodeFragment
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| - Allow an organizer to view & download a QR code from an event. - Allow organizer to enable/disable storing hash data for a QR code. | Event <br/> EventController <br/> User <br/> MainActivity|
+
+###EventMapFragment
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| - Allow an organizer to view entrants' locations on a map.| Event <br/> EventController <br/> User <br/> MainActivity|
+
+
+###EventSampleFragment
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| - Allow an organizer to set the sample amount for an event. | Event <br/> EventController <br/> User <br/> MainActivity|
 
 ### FacilityFragment
 | Responsibilities  | Collaborators |
@@ -143,11 +179,6 @@
 | ------------- | ------------- |
 | - Allow event organizers to view all entrants and their status (waiting, chosen, canceled, enrolled) | Event <br/> MainActivity|
 
-### ViewEventsFragment
-| Responsibilities  | Collaborators |
-| ------------- | ------------- |
-| - Allow entrants to view all events they are waiting for/have confirmed (depending on the context) | Event <br/> MainActivity|
-
 ### BrowseImageFragment
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
@@ -163,7 +194,12 @@
 | ------------- | ------------- |
 | - Allow admins to delete images (event posters, profile pictures, etc.). | QRCode<br/> QRCodeController<br/> User<br/> MainActivity  |
 
+###AdminDashBoardActivity
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| - Creates new fragments to allow users to view their profile, events, and facility <br/> - Sets up listeners for various UI elements to allow fragments to be displayed when necessary | Event <br/> User<br/> Facility <br/> QRCode <br/> Image <br/> UserController <br/>EventController <br/> FacilityController <br/> QRCodeController <br/> ImageController <br/> ProfileFragment <br/> BrowseProfileFragment <br/> DeleteProfileFragment <br/> EventFragment <br/>  BrowseEventFragment <br/> DeleteEventFragment <br/> FacilityFragment<br/> BrowseFacilityFragment <br/>  DeleteFacilityFragment<br/> BrowseImageFragment <br/> DeleteImageFragment <br/> DeleteQRDataFragment |
+
 ### MainActivity
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Creates new fragments to allow users to view their profile, events, and facility <br/> - Sets up listeners for various UI elements to allow fragments to be displayed when necessary | Event <br/> User<br/> Facility <br/> QRCode <br/> Image <br/> UserController <br/>EventController <br/> FacilityController <br/> QRCodeController <br/> ImageController <br/> ProfileFragment <br/> BrowseProfileFragment <br/> ManageProfileFragment <br/> DeleteProfileFragment <br/> EventFragment <br/> JoinEventFragment <br/> LeaveEventFragment <br/> CreateEventFragment <br/> ManageEventFragment <br/> DeleteEventFragment <br/> ManagePosterFragment <br/> InvitationFragment <br/> CancelEntrantFragment <br/> ViewEntrantsFragment </br> ViewEventsFragment <br/>BrowseImageFragment <br/> DeleteImageFragment <br/> DeleteQRDataFragment   |
+| -Dashboard for users. - Let users navitage to entered events, and their facility. - Creates new fragments to allow users to view their profile, events, and facility <br/> - Sets up listeners for various UI elements to allow fragments to be displayed when necessary | Event <br/> User<br/> Facility <br/> QRCode <br/> Image <br/> UserController <br/>EventController <br/> FacilityController <br/> QRCodeController <br/> ImageController <br/> ProfileFragment <br/> UploadProfilePictureFragment <br/> ManageProfileFragment <br/> EventFragment <br/> JoinEventFragment <br/> ConfirmationFragment <br/> LeaveEventFragment <br/> CreateEventFragment <br/> ManageEventFragment <br/> UploadPosterFragment <br/>  EventQRCodeFragment <br/> EventMapFragment <br/> EventSampleFragment <br/> InvitationFragment <br/> CancelEntrantFragment <br/> ViewEntrantsFragment </br> ViewEventsFragment <br/>|
