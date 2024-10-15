@@ -1,7 +1,7 @@
 ### Event
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Store information about an event. <br/> - Keep track of entrants who are waiting for the draw of an event. <br/> - Keep track of entrants chosen as attendees of an event. <br/> - Randomly select entrants from waiting list. <br/> - Send notifications to users for event updates. <br/> - Generate QR code for event registration | Facility <br/> User <br/> QRCode <br/> Image <br/> EventFragment <br/> UploadPosterFragment <br/> EventQRCodeFragment <br/> EventMapFragment <br/> EventSampleFragment <br/> BrowseEventsFragment <br/> DeleteEventFragment <br/> ManageEventFragment <br/> JoinEventFragment <br/> LeaveEventFragment <br/> ManagePosterFragment <br/> ViewEntrants </br> ViewEventsFragment </br> FragmentEventController <br/> MainActivity <br/> OrganizerDashBoardActivity <br/> AdminDashBoardActivity|
+| - Store information about an event. <br/> - Keep track of entrants who are waiting for the draw of an event. <br/> - Keep track of entrants chosen as attendees of an event. <br/> - Randomly select entrants from waiting list. <br/> - Send notifications to users for event updates. <br/> - Generate QR code for event registration | Facility <br/> User <br/> QRCode <br/> Image <br/> EventFragment <br/> UploadPosterFragment <br/> EventQRCodeFragment <br/> EventMapFragment <br/> EventSampleFragment <br/> BrowseEventsFragment <br/> DeleteEventFragment <br/> ManageEventFragment <br/> JoinEventFragment <br/> LeaveEventFragment <br/> ManagePosterFragment <br/> ViewEntrants <br/> ViewEventsFragment <br/> FragmentEventController <br/> MainActivity <br/> OrganizerDashBoardActivity <br/> AdminDashBoardActivity|
 
 ### Facility
 | Responsibilities  | Collaborators |
@@ -11,7 +11,7 @@
 ### User
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Store information about a user. <br/> - Keep list of entered events, and events being waited for. <br/> - Keep list of owned facility and owned events. <br/> - Store profile picture of a user. <br/> - Handle deterministic profile image generation (if no profile picture is provided). <br/> - Store images uploaded by a user. <br/> - Allows/denies user permissions depending on status as entrant, organizer or admin. <br/> - Store user settings (opt out of notifications) | Event<br/> Facility<br/> Media <br/> QRCode <br/> Image <br/> ProfileFragment <br/> ManageProfileFragment <br/> UploadProfilePictureFragment </br> ConfirmationFragment </br> NotificationFragment </br> DeleteProfileFragment <br/> CreateFacilityFragment <br/> BrowseEventsFragment <br/> DeleteEventFragment <br/> ManageEventFragment </br> UploadPosterFragment <br/> EventQRCodeFragment <br/> EventMapFragment <br/> EventSampleFragment <br/> JoinEventFragment <br/> LeaveEventFragment <br/> ManagePosterFragment <br/> BrowseFacilitiesFragment <br/> CreateEventFragment <br/> ManageFacilityFragment <br/> DeleteFacilityFragment <br/> ViewEntrants </br> ViewEventsFragment <br/> UserController <br/> BrowseProfilesFragment <br/> MainActivity <br/> OrganizerDashBoardActivity <br/> AdminDashBoardActivity|
+| - Store information about a user. <br/> - Keep list of entered events, and events being waited for. <br/> - Keep list of owned facility and owned events. <br/> - Store profile picture of a user. <br/> - Handle deterministic profile image generation (if no profile picture is provided). <br/> - Store images uploaded by a user. <br/> - Allows/denies user permissions depending on status as entrant, organizer or admin. <br/> - Store user settings (opt out of notifications) | Event<br/> Facility<br/> Media <br/> QRCode <br/> Image <br/> ProfileFragment <br/> ManageProfileFragment <br/> UploadProfilePictureFragment <br/> ConfirmationFragment <br/> NotificationFragment <br/> DeleteProfileFragment <br/> CreateFacilityFragment <br/> BrowseEventsFragment <br/> DeleteEventFragment <br/> ManageEventFragment <br/> UploadPosterFragment <br/> EventQRCodeFragment <br/> EventMapFragment <br/> EventSampleFragment <br/> JoinEventFragment <br/> LeaveEventFragment <br/> ManagePosterFragment <br/> BrowseFacilitiesFragment <br/> CreateEventFragment <br/> ManageFacilityFragment <br/> DeleteFacilityFragment <br/> ViewEntrants </br> ViewEventsFragment <br/> UserController <br/> BrowseProfilesFragment <br/> MainActivity <br/> OrganizerDashBoardActivity <br/> AdminDashBoardActivity|
 
 ### QRCode
 | Responsibilities  | Collaborators |
@@ -26,7 +26,7 @@
 ### UserController
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Handle user profile changes (email, name, profile picture). <br/> - Handle user settings changes (opt in/out of notifications). | User<br/> ProfileFragment <br/> ManageProfileFragment <br/> DeleteProfileFragment <br/> UploadProfilePictureFragment </br> ConfirmationFragment </br> NotificationFragment </br> CreateFacilityFragment <br/> MainActivity <br/> OrganizerDashBoardActivity <br/> AdminDashBoardActivity |
+| - Handle user profile changes (email, name, profile picture). <br/> - Handle user settings changes (opt in/out of notifications). | User<br/> ProfileFragment <br/> ManageProfileFragment <br/> DeleteProfileFragment <br/> UploadProfilePictureFragment <br/> ConfirmationFragment <br/> NotificationFragment <br/> CreateFacilityFragment <br/> MainActivity <br/> OrganizerDashBoardActivity <br/> AdminDashBoardActivity |
 
 ### EventController
 | Responsibilities  | Collaborators |
@@ -207,7 +207,7 @@
 ###OrganizerDashBoardActivity
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| - Dashboard for organizers. <br/> - Sets up listeners for various UI elements to allow fragments to allow organizers to perform various actions. |Event <br/> User<br/> Facility <br/> QRCode <br/> Image <br/> UserController <br/>EventController <br/> FacilityController <br/> QRCodeController <br/> ImageController <br/> EventFragment <br/> CreateEventFragment <br/> ManageEventFragment <br/> UploadPosterFragment <br/>  EventQRCodeFragment <br/> EventMapFragment <br/> EventSampleFragment <br/> CancelEntrantFragment <br/> ViewEntrantsFragment </br> ViewEventsFragment <br/> |
+| - Dashboard for organizers. <br/> - Sets up listeners for various UI elements to allow fragments to allow organizers to perform various actions. |Event <br/> User<br/> Facility <br/> QRCode <br/> Image <br/> UserController <br/>EventController <br/> FacilityController <br/> QRCodeController <br/> ImageController <br/> EventFragment <br/> CreateEventFragment <br/> ManageEventFragment <br/> UploadPosterFragment <br/>  EventQRCodeFragment <br/> EventMapFragment <br/> EventSampleFragment <br/> CancelEntrantFragment <br/> ViewEntrantsFragment <br/> ViewEventsFragment <br/> |
 
 ### MainActivity
 | Responsibilities  | Collaborators |
