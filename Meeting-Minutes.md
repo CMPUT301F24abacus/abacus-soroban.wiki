@@ -3,5 +3,5 @@ Record of meeting minutes.
 # Oct 19th.
 [Abacus Meeting Minutes - Oct. 19th.pdf](https://github.com/user-attachments/files/17447186/Abacus.Meeting.Minutes.-.Oct.19th.pdf)
 
-#Oct 29th
+# Oct 29th
 [Abacus Meeting Minutes - Oct. 29th.pdf](https://github.com/user-attachments/files/17564467/Abacus.Meeting.Minutes.-.Oct.29th.pdf)
