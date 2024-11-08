@@ -8,6 +8,7 @@
     * [Admin](https://github.com/CMPUT301F24abacus/abacus-soroban/wiki/App-Storyboard:-Admin)
     * [Organizer](https://github.com/CMPUT301F24abacus/abacus-soroban/wiki/App-Storyboard:-Organizer)
     * [Entrant/User](https://github.com/CMPUT301F24abacus/abacus-soroban/wiki/App-Storyboard:-Entrant-User)
+4. [UML Diagram](https://github.com/CMPUT301F24abacus/abacus-soroban/wiki/UML)
 # Team
 Aaryan - [AaryanHazCompter](https://github.com/AaryanHazCompter)
 <br>Ayan - [ayanimranch](https://github.com/ayanimranch)
