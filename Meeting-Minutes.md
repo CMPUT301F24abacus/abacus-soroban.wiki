@@ -1,27 +1,47 @@
 Record of meeting minutes.
 
 # Oct 19th.
+[Abacus Meeting Minutes - Oct. 19th.pdf](https://github.com/user-attachments/files/17447186/Abacus.Meeting.Minutes.-.Oct.19th.pdf)
 Main points:
+
 Ground rules
+
 Weekly sprints
+
 Tasks
 
+
 Attendance:
+
 Aaryan
+
 Ayan
+
 Edwin
+
 Jerry
+
 Kevin
+
 Matthieu
+
+
 
 Ground Rules:
 Check in frequently (ideally every 1-2 days)
+
 Nothing crazy, just a quick “I got … done”
+
 Larger check-ins can be done during labs on Tuesdays
+
 Don’t ghost
+
 Within reason, try to respond to stuff as soon as you get the chance
+
 Not responding at all if things are going bad will not make the problems go away (it’ll just make stuff worse)
+
 Be honest
+
 If you’re behind schedule/ have a lot on your plate and don’t think you can get things done, just say so
 Much better to let everyone help out than to not say anything and just crunching right before the deadline
 If a task is not what you expected/don’t feel like you know how to do it, say so and we can discuss/help/reassign
@@ -53,6 +73,7 @@ US 03.05.01
 US 03.01.01
 US 03.02.01
 US 03.07.01
+
 For Oct. 29
 US 01.01.01
 US 01.01.02
@@ -78,6 +99,7 @@ US 03.05.01
 US 03.01.01
 US 03.02.01
 US 03.07.01
+
 For Nov. 1
 US 01.01.01
 US 01.01.02
@@ -107,59 +129,88 @@ US 03.07.01
 Tasks:
 Ask Nic about notifications, how admin should work
 Oct. 22nd
+
 Set up firebase stuff
 Done for Oct. 29th
 Kevin, Matthieu
+
 QR code
 Done for Oct. 29th
 Jerry, Edwin
+
 UI
 Aaryan, Ayan
 Mostly done for Oct. 29th
+
 UML
 Mostly done for Oct. 29th
 Review & discuss during meetings
 Joint effort
+
 Test Cases
 Mostly done for Oct. 29th
 Joint effort
+
 Extra OOD stuff
 Mostly done for Oct. 29th
 Joint effort
 
 # Oct 29th
+[Abacus Meeting Minutes - Oct. 29th.pdf](https://github.com/user-attachments/files/17564467/Abacus.Meeting.Minutes.-.Oct.29th.pdf)
 Main points:
 Ground rules
+
 What’s done so far?
+
 Weekly sprints
+
 Tasks
 
 Attendance:
+
 Aaryan
+
 Ayan
+
 Edwin
+
 Jerry
+
 Kevin
+
 Matthieu
+
+
 
 Ground Rules:
 Check in frequently (ideally every 1-2 days)
+
 Nothing crazy, just a quick “I got … done”
+
 Larger check-ins can be done during labs on Tuesdays
+
 Don’t ghost
+
 Within reason, try to respond to stuff as soon as you get the chance
+
 Not responding at all if things are going bad will not make the problems go away (it’ll just make stuff worse)
+
 Be honest
+
 If you’re behind schedule/ have a lot on your plate and don’t think you can get things done, just say so
 Much better to let everyone help out than to not say anything and just crunching right before the deadline
 If a task is not what you expected/don’t feel like you know how to do it, say so and we can discuss/help/reassign
 Ask for help :)
 
+
+
 What’s done so far?:
 Model Classes
 Most are “done” (still need to add firebase functionality, qr code & images)
+
 Controller Classes
 Most are “done”
+
 UI
 UserDashboard
 Notification
@@ -174,6 +225,7 @@ QR Codes
 
 
 Weekly Sprints:
+
 For Oct. 22
 US 01.01.01
 US 01.01.02
@@ -198,6 +250,7 @@ US 03.05.01
 US 03.01.01
 US 03.02.01
 US 03.07.01
+
 For Oct. 29
 US 01.01.01
 US 01.01.02
@@ -223,6 +276,7 @@ US 03.05.01
 US 03.01.01
 US 03.02.01
 US 03.07.01
+
 For Nov. 1
 US 01.01.01
 US 01.01.02
@@ -252,8 +306,10 @@ US 03.07.01
 Tasks:
 Integrate images into event/user classes
 Jerry
+
 Integrate QR codes into event/user classes
 Jerry, Edwin
+
 Develop functionality for admin
 Browsing
 Removing
@@ -262,32 +318,54 @@ Kevin
 
 
 # Nov 5th
+[Abacus Meeting Minutes - Nov. 5th.pdf](https://github.com/user-attachments/files/17684735/Abacus.Meeting.Minutes.-.Nov.5th.pdf)
 Main points:
+
 Ground rules
+
 What’s done so far?
+
 What needs to be done?
+
 Who’s doing what
 
 Attendance:
+
 Aaryan
+
 Ayan
+
 Edwin
+
 Jerry
+
 Kevin
+
 Matthieu
+
+
 
 Ground Rules:
 Check in frequently (ideally every 1-2 days)
+
 Nothing crazy, just a quick “I got … done”
+
 Larger check-ins can be done during labs on Tuesdays
+
 Don’t ghost
+
 Within reason, try to respond to stuff as soon as you get the chance
+
 Not responding at all if things are going bad will not make the problems go away (it’ll just make stuff worse)
+
 Be honest
+
 If you’re behind schedule/ have a lot on your plate and don’t think you can get things done, just say so
 Much better to let everyone help out than to not say anything and just crunching right before the deadline
 If a task is not what you expected/don’t feel like you know how to do it, say so and we can discuss/help/reassign
 Ask for help :)
+
+
 
 What needs to be done?:
 Organizer UI
@@ -329,33 +407,56 @@ Last step thing
 Storyboards
 Ayan,Aaryan
 
-# Nov 11th
+# Nov 19th
+[Abacus Meeting Minutes - Nov. 19th.pdf](https://github.com/user-attachments/files/17823826/Abacus.Meeting.Minutes.-.Nov.19th.pdf)
 Main points:
+
 Ground rules
+
 What’s done so far?
+
 What needs to be done?
+
 Who’s doing what
 
+
 Attendance:
+
 Aaryan
+
 Ayan
+
 Edwin
+
 Jerry
+
 Kevin
+
 Matthieu
+
+
 
 Ground Rules:
 Check in frequently (ideally every 1-2 days)
+
 Nothing crazy, just a quick “I got … done”
+
 Larger check-ins can be done during labs on Tuesdays
+
 Don’t ghost
+
 Within reason, try to respond to stuff as soon as you get the chance
+
 Not responding at all if things are going bad will not make the problems go away (it’ll just make stuff worse)
+
 Be honest
+
 If you’re behind schedule/ have a lot on your plate and don’t think you can get things done, just say so
 Much better to let everyone help out than to not say anything and just crunching right before the deadline
 If a task is not what you expected/don’t feel like you know how to do it, say so and we can discuss/help/reassign
 Ask for help :)
+
+
 
 Tasks
 Create “Addressing TA feedback” doc from Nic’s feedback for part 4
