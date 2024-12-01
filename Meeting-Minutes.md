@@ -565,6 +565,9 @@ Clean up branches… delete branches after we make PRs
 
 
 # Nov 26th
+
+[Abacus Meeting Minutes - Nov. 26th.pdf](https://github.com/user-attachments/files/17970284/Abacus.Meeting.Minutes.-.Nov.26th.pdf)
+
 Main points:
 Ground rules
 What’s done so far?
@@ -722,3 +725,6 @@ Demo Plan
 Kevin → “Admin”
 Matthieu → “Organizer”
 Jerry, Edwin, Aaryan and Ayan → “Entrant”
+
+
+# Dec 1st
